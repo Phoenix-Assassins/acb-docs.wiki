@@ -23,4 +23,4 @@
 | 8 | Leaving session |
 | 9 | Releasing network |
 | 10 |  |
-| 11 |  |
+| 11 | Joining session 2 |
