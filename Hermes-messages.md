@@ -1,3 +1,4 @@
+# Hermes messages
 Hermes services, tasks and `RDVInterface` can receive and handle internal messages, identified by a registered mask and type.
 
 `HermesInterface` owns a message dispatcher object that adds and deletes messages to/from queues. The mask identifies target handler, type identifies a single message and tied behaviour.
