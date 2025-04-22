@@ -3,9 +3,13 @@ Hermes services, tasks and `RDVInterface` can receive and handle internal messag
 
 `HermesInterface` owns a message dispatcher object that adds and deletes messages to/from queues. The mask identifies target handler, type identifies a single message and tied behaviour.
 
+The messages are then processed in `step()` methods of any service implementing `Hermes::BaseService` or any task implementing `Task`, although the mask for tasks is always 0.
+
+Internally the message data is stored in pointer buffers; there are separate buffers for mask, type and user data read in that order.
+
 ## Handlers
 
-| ID  | Handler mask| Service (handler)|
+| ID  | Handler mask | Service (handler)|
 | --- | ------------ | ---------------- |
 | 4   | 0            | Matchmaking      |
 | 7   | 0x8081       | MatchmakingRDV2  |
