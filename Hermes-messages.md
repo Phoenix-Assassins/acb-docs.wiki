@@ -9,7 +9,7 @@ Internally the message data is stored in pointer buffers; there are separate buf
 
 ## Handlers
 
-| ID  | Handler mask | Service (handler)|
+| ID  | Msg type mask | Service (handler)|
 | --- | ------------ | ---------------- |
 | 4   | 0            | Matchmaking      |
 | 7   | 0x8081       | MatchmakingRDV2  |
