@@ -2,110 +2,110 @@
 
 ## Methods
 Below are the methods used by Brotherhood.
-| ID | Class | Method |
-|:-:|--|--|
-| 1 |  | AddDuplicaLocation |
-| 2 |  | DeleteDuplica |
-| 3 |  | RemoveFromCachedDuplicationSet |
-| 4 |  | RequestIDRangeFromMaster |
-| 5 |  | ConfirmElection |
-| 6 |  | DeclinePromotion |
-| 7 |  | ElectNewMaster |
-| 8 |  | KickOut |
-| 9 |  | ReportFault |
-| 10 |  | RetrieveURLs |
-| 11 |  | SynchronizeTermination |
-| 12 |  | SignalAsFaulty |
-| 13 |  | AdjustTime |
-| 14 |  | SyncRequest |
-| 15 |  | SyncResponse |
-| 16 |  | OnSendToEntity |
-| 17 |  | OnSendDecoyToEntity |
-| 18 |  | S2C_PostRespawn |
-| 19 |  | S2C_SwitchNPCMode |
-| 20 |  | S2C_Transition |
-| 21 |  | S2C_TransitionToLedgeClimb |
-| 22 |  | S2C_TransitFromLedgeOrClimbToDieRagdoll |
-| 23 |  | S2C_NotifyDamageKill |
-| 24 |  | S2C_NotifyHumiliation |
-| 25 |  | S2C_GettingIrrelevant |
-| 26 |  | S2C_GettingRelevant |
-| 27 |  | C2S_NeedsResynchro |
-| 28 |  | S2C_HasSpawnMyPlayer |
-| 29 |  | R2M_SendApplyThrowingKnifeEffects |
-| 30 |  | M2All_ApplyThrowingKnifeEffects |
-| 31 |  | M2R_SendKickVictim |
-| 32 |  | M2R_ChaseExpertActivated |
-| 33 |  | M2All_WantsKill |
-| 34 |  | M2S_HeyWhatAboutThisConflict |
-| 35 |  | M2All_Suicide |
-| 36 |  | S2C_CollidedEvent |
-| 37 |  | C2S_CollidedEvent |
-| 38 |  | C2S_RequestPosition |
-| 39 |  | RMC_SetGroupTarget |
-| 40 |  | D2M_RequestSwapSkin |
-| 41 |  | D2M_SendDamageKillEvent |
-| 42 |  | C2S_ChangeSingleTarget |
-| 43 |  | C2S_NotifyDamageKill |
-| 44 |  | U2A_NotifyEscape |
-| 45 |  | U2A_NotifyChase |
-| 46 |  | U2A_DisplayTeamMateScore |
-| 47 |  | U2A_NotifySpecialScore |
-| 48 |  | M2R_RequestChase |
-| 49 |  | R2M_NotifyTag |
-| 50 |  | M2R_UpdateTagData |
-| 51 |  | M2R_SetDUALAssassin |
-| 52 |  | M2R_SetDUALTarget |
-| 53 |  | M2R_UpdateScore |
-| 54 |  | M2R_NextRound |
-| 55 |  | M2R_UpdateTeamInfo |
-| 56 |  | M2R_UpdateTeamValidity |
-| 57 |  | R2M_DispatchConflict |
-| 58 |  | M2A_DispatchConflictResolution |
-| 59 |  | M2A_UnreliableDispatchConflictResolution |
-| 60 |  | S2C_NotifyGameModeEvent |
-| 61 |  | S2C_NotifySetTimeOfDay |
-| 62 |  | S2C_NotifyCoteChanged |
-| 63 |  | C2S_Skin_WantToSelectSkin |
-| 64 |  | C2S_Team_WantToSelectTeam |
-| 65 |  | M2D_FindVIParoundFor |
-| 66 |  | M2D_UnsetVIP |
-| 67 |  | M2D_RequestVIP |
-| 68 |  | C2S_Skin_UnselectSkin |
-| 69 |  | C2S_Team_UnselectTeam |
-| 70 |  | O2O_SendPunkBusterData |
-| 71 |  | O2O_SendPunkBusterKick |
-| 72 |  | O2O_SendMarkAsPbCheater |
-| 73 |  | AskSpawnPointToServer |
-| 74 |  | TellServerSpawnIsDone |
-| 75 |  | AnswerSpawnPointToDuplica |
-| 76 |  | C2S_CloseToPickup |
-| 77 |  | S2C_GivePickup |
-| 78 |  | M2D_PlayMultiSound |
-| 79 |  | M2D_PlayMultiSoundOnEntity |
-| 80 |  | R2M_AbilityActivation |
-| 81 |  | ChangeSession |
-| 82 |  | JoinSession |
-| 83 |  | UpdateSessionHost |
-| 84 |  | StartRematch |
-| 85 |  | NetObjectAreDestroyed |
-| 86 |  | WorldIsDestroyed |
-| 87 |  | DoWorldCleanup |
-| 88 |  | DoContinueRematch |
-| 89 |  | BecomeJoining |
-| 90 |  | KickedFromGroup |
-| 91 |  | PlayVoiceBuffer |
-| 92 |  | AllocSlot |
-| 93 |  | FreeSlot |
-| 94 |  | ReserveSlotForNPC |
-| 95 |  | AllocSlotForPlayer |
-| 96 |  | AllocSlotForNPC |
-| 97 |  | ResetSlots |
-| 98 |  | OnTrigger |
-| 99 |  | AllocElevator |
-| 100 |  | FreeElevator |
-| 101 |  | AllocCornerTurn |
-| 102 |  | FreeCornerTurn |
-| 103 |  | SendHashDataToPlayerAboutHimself |
-| 104 |  | VerifyHashDataFromPlayerAboutMyself |
-| 105 |  | SendHashToRDVServerAboutPlayer |
+| ID | DO class | Method |
+|:-:|:-:|--|
+| 1 | RootDO | AddDuplicaLocation |
+| 2 | RootDO | DeleteDuplica |
+| 3 | RootDO | RemoveFromCachedDuplicationSet |
+| 4 | IDGenerator | RequestIDRangeFromMaster |
+| 5 | PromotionReferee | ConfirmElection |
+| 6 | PromotionReferee | DeclinePromotion |
+| 7 | PromotionReferee | ElectNewMaster |
+| 8 | Session | KickOut |
+| 9 | Session | ReportFault |
+| 10 | Session | RetrieveURLs |
+| 11 | Session | SynchronizeTermination |
+| 12 | Station | SignalAsFaulty |
+| 13 | SessionClock | AdjustTime |
+| 14 | SessionClock | SyncRequest |
+| 15 | SessionClock | SyncResponse |
+| 16 | NetEntity | OnSendToEntity |
+| 17 | NetEntity | OnSendDecoyToEntity |
+| 18 | NetPlayer | S2C_PostRespawn |
+| 19 | NetPlayer | S2C_SwitchNPCMode |
+| 20 | NetPlayer | S2C_Transition |
+| 21 | NetPlayer | S2C_TransitionToLedgeClimb |
+| 22 | NetPlayer | S2C_TransitFromLedgeOrClimbToDieRagdoll |
+| 23 | NetPlayer | S2C_NotifyDamageKill |
+| 24 | NetPlayer | S2C_NotifyHumiliation |
+| 25 | NetPlayer | S2C_GettingIrrelevant |
+| 26 | NetPlayer | S2C_GettingRelevant |
+| 27 | NetPlayer | C2S_NeedsResynchro |
+| 28 | NetPlayer | S2C_HasSpawnMyPlayer |
+| 29 | NetPlayer | R2M_SendApplyThrowingKnifeEffects |
+| 30 | NetPlayer | M2All_ApplyThrowingKnifeEffects |
+| 31 | NetPlayer | M2R_SendKickVictim |
+| 32 | NetPlayer | M2R_ChaseExpertActivated |
+| 33 | NetPlayer | M2All_WantsKill |
+| 34 | NetPlayer | M2S_HeyWhatAboutThisConflict |
+| 35 | NetPlayer | M2All_Suicide |
+| 36 | NetGenericNPC | S2C_CollidedEvent |
+| 37 | NetGenericNPC | C2S_CollidedEvent |
+| 38 | NetGenericNPC | C2S_RequestPosition |
+| 39 | NetGenericNPC | RMC_SetGroupTarget |
+| 40 | NetGenericNPC | D2M_RequestSwapSkin |
+| 41 | NetGenericNPC | D2M_SendDamageKillEvent |
+| 42 | NetGameInfo | C2S_ChangeSingleTarget |
+| 43 | NetGameInfo | C2S_NotifyDamageKill |
+| 44 | NetGameInfo | U2A_NotifyEscape |
+| 45 | NetGameInfo | U2A_NotifyChase |
+| 46 | NetGameInfo | U2A_DisplayTeamMateScore |
+| 47 | NetGameInfo | U2A_NotifySpecialScore |
+| 48 | NetGameInfo | M2R_RequestChase |
+| 49 | NetGameInfo | R2M_NotifyTag |
+| 50 | NetGameInfo | M2R_UpdateTagData |
+| 51 | NetGameInfo | M2R_SetDUALAssassin |
+| 52 | NetGameInfo | M2R_SetDUALTarget |
+| 53 | NetGameInfo | M2R_UpdateScore |
+| 54 | NetGameInfo | M2R_NextRound |
+| 55 | NetGameInfo | M2R_UpdateTeamInfo |
+| 56 | NetGameInfo | M2R_UpdateTeamValidity |
+| 57 | NetGameInfo | R2M_DispatchConflict |
+| 58 | NetGameInfo | M2A_DispatchConflictResolution |
+| 59 | NetGameInfo | M2A_UnreliableDispatchConflictResolution |
+| 60 | NetGameInfo | S2C_NotifyGameModeEvent |
+| 61 | NetGameInfo | S2C_NotifySetTimeOfDay |
+| 62 | NetGameInfo | S2C_NotifyCoteChanged |
+| 63 | NetGameInfo | C2S_Skin_WantToSelectSkin |
+| 64 | NetGameInfo | C2S_Team_WantToSelectTeam |
+| 65 | NetGameInfo | M2D_FindVIParoundFor |
+| 66 | NetGameInfo | M2D_UnsetVIP |
+| 67 | NetGameInfo | M2D_RequestVIP |
+| 68 | NetGameInfo | C2S_Skin_UnselectSkin |
+| 69 | NetGameInfo | C2S_Team_UnselectTeam |
+| 70 | NetGameInfo | O2O_SendPunkBusterData |
+| 71 | NetGameInfo | O2O_SendPunkBusterKick |
+| 72 | NetGameInfo | O2O_SendMarkAsPbCheater |
+| 73 | NetMultiSpawnManager | AskSpawnPointToServer |
+| 74 | NetMultiSpawnManager | TellServerSpawnIsDone |
+| 75 | NetMultiSpawnManager | AnswerSpawnPointToDuplica |
+| 76 | NetPickupObject | C2S_CloseToPickup |
+| 77 | NetPickupObject | S2C_GivePickup |
+| 78 | NetSoundReplicator | M2D_PlayMultiSound |
+| 79 | NetSoundReplicator | M2D_PlayMultiSoundOnEntity |
+| 80 | NetAbilityManager | R2M_AbilityActivation |
+| 81 | OnlinePlayer | ChangeSession |
+| 82 | OnlinePlayer, NetGroupMember | JoinSession |
+| 83 | OnlinePlayer | UpdateSessionHost |
+| 84 | OnlinePlayer | StartRematch |
+| 85 | OnlinePlayer | NetObjectAreDestroyed |
+| 86 | OnlinePlayer | WorldIsDestroyed |
+| 87 | OnlinePlayer | DoWorldCleanup |
+| 88 | OnlinePlayer | DoContinueRematch |
+| 89 | NetGroupMember | BecomeJoining |
+| 90 | NetGroupMember | KickedFromGroup |
+| 91 | NetChatter | PlayVoiceBuffer |
+| 92 | NetAttractorObject | AllocSlot |
+| 93 | NetAttractorObject, NetRestObject | FreeSlot |
+| 94 | NetRestObject | ReserveSlotForNPC |
+| 95 | NetRestObject | AllocSlotForPlayer |
+| 96 | NetRestObject | AllocSlotForNPC |
+| 97 | NetRestObject | ResetSlots |
+| 98 | NetTrigger | OnTrigger |
+| 99 | NetElevatorObject | AllocElevator |
+| 100 | NetElevatorObject | FreeElevator |
+| 101 | NetCornerTurnObject | AllocCornerTurn |
+| 102 | NetCornerTurnObject | FreeCornerTurn |
+| 103 | NetArbitrationManager | SendHashDataToPlayerAboutHimself |
+| 104 | NetArbitrationManager | VerifyHashDataFromPlayerAboutMyself |
+| 105 | NetArbitrationManager | SendHashToRDVServerAboutPlayer |
